@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Login — YAQOUT&KA7L</title>
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body data-auth="login">
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <div class="logo" aria-hidden="true"><span>Y&K</span></div>
+      <div class="brand-title">
+        <b>YAQOUT&amp;KA7L</b>
+        <small>Black &amp; White Streetwear</small>
+      </div>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    <nav class="menu" id="menu">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="hoodies.html">Hoodies</a>
+      <a class="" href="tshirts.html">T-Shirts</a>
+      <a class="" href="cart.html">Shipping Bag <span class="badge" id="cartCount">0</span></a>
+      <a class="active" href="login.html">Login</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="auth panel pad">
+    <div class="kicker">Account</div>
+    <h1 class="h1" style="margin:10px 0 0">Login</h1>
+    <p class="lead" style="margin-top:10px">Login to continue to checkout (demo).</p>
+
+    <div id="msg"></div>
+
+    <form class="form" id="loginForm">
+      <div>
+        <label>Email</label>
+        <input class="input" type="email" name="email" placeholder="you@example.com" required/>
+      </div>
+      <div>
+        <label>Password</label>
+        <input class="input" type="password" name="password" placeholder="••••••••" required/>
+      </div>
+      <button class="btn primary" type="submit">Login</button>
+    </form>
+
+    <div class="helper">
+      Don’t have an account? <a href="register.html"><b>Create one</b></a>.
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container foot-grid">
+    <div>
+      <div style="font-weight:700;color:rgba(245,245,247,.92)">YAQOUT&amp;KA7L</div>
+      <div class="small">In only two colors — black holds the memory and white tells what was never said.</div>
+    </div>
+    <div class="tag">Instagram: <a href="https://instagram.com/yaqout_ka7l" target="_blank" rel="noreferrer">@yaqout_ka7l</a></div>
+    <div class="small">© <span id="year"></span> YAQOUT&amp;KA7L. All rights reserved.</div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+<script src="assets/auth.js"></script>
+</body>
+</html>
