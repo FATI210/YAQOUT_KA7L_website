@@ -1,3 +1,4 @@
+/*
 :root{
   --bg:#0b0b0d;
   --card:#111116;
@@ -164,9 +165,10 @@ img{max-width:100%;display:block}
 .helper{color:var(--muted);font-size:13px;line-height:1.6;margin-top:10px}
 .alert{padding:12px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:rgba(245,245,247,.9)}
 .hero {
-  min-height: 90vh;
+  min-height: 100vh;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 .hero-grid {
@@ -230,3 +232,49 @@ body {
   justify-content: center;
   margin-top: 40px;
 }
+.section {
+  margin-top: -120px;
+}
+.why {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.footer {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+html, body {
+  height: auto;
+  overflow-y: auto;
+}
+
+
+.why {
+  position: absolute;
+  bottom: 80px;
+  width: 100%;
+}
+.why h2 {
+  margin-top: 0;
+}
+
+.why p {
+  margin-bottom: 20px;
+}
+.hero {
+  padding-top: 0;
+  margin-top: -80px;
+}
+.hero-grid {
+  transform: translateY(-80px);
+}
+.why {
+  margin-top: -40px;
+}
+.cards {
+  margin-top: 120px;
+}
+.panel.pad {
+  margin-top: 120px;
+}
+*/

@@ -1,0 +1,28 @@
+.section{
+  padding-top:120px;
+}
+.total{margin-top:20px}
+/* Keep content below sticky navbar */
+main {
+  padding-top: 90px;
+}
+
+/* Cart table spacing */
+.table {
+  margin-top: 30px;
+}
+
+/* Total box spacing */
+.total {
+  margin-top: 30px;
+}
+
+/* Checkout buttons */
+.btn.primary {
+  margin-top: 20px;
+}
+
+/* Footer breathing space */
+.footer {
+  margin-top: 60px;
+}

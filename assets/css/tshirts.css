@@ -1,0 +1,24 @@
+/* Keep space only for the fixed navbar */
+main {
+  padding-top: 72px;   /* navbar height (68px) + small breathing room */
+}
+
+/* Shop header container */
+.section {
+  padding-top: 0;     /* REMOVE global spacing */
+}
+
+/* First section (Shop panel) */
+.section:first-child {
+  margin-top: 16px;   /* slight separation from navbar */
+}
+
+/* Description under title */
+.lead {
+  margin-top: 12px;
+}
+
+/* Product grid spacing */
+.cards {
+  margin-top: 32px;
+}

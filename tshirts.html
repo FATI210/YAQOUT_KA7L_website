@@ -2,30 +2,49 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>T‑Shirts — YAQOUT&KA7L</title>
-  <link rel="stylesheet" href="assets/styles.css"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>T-Shirts — YAQOUT&KA7L</title>
+
+  <!-- =========================
+       BACKUP (old global file)
+       ========================= -->
+  <!-- <link rel="stylesheet" href="assets/styles.css"> -->
+
+  <!-- =========================
+       NEW CSS SYSTEM
+       ========================= -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/tshirts.css">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body data-kind="tshirts">
 <header class="nav">
   <div class="container nav-inner">
-    <a class="brand" href="index.html">
-      <div class="logo" aria-hidden="true"><span>Y&K</span></div>
+
+    <div class="brand">
+      <img src="assets/img/logo.png" class="brand-logo" alt="YAQOUT & KA7L Logo">
       <div class="brand-title">
-        <b>YAQOUT&amp;KA7L</b>
-        <small>Black &amp; White Streetwear</small>
+        <b>YAQOUT&KA7L</b>
+        <small>Black & White Streetwear</small>
       </div>
-    </a>
-    <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+
+    <button class="hamburger" id="hamburger">☰</button>
+
     <nav class="menu" id="menu">
-      <a class="" href="index.html">Home</a>
-      <a class="" href="hoodies.html">Hoodies</a>
-      <a class="active" href="tshirts.html">T-Shirts</a>
-      <a class="" href="cart.html">Shipping Bag <span class="badge" id="cartCount">0</span></a>
-      <a class="" href="login.html">Login</a>
+      <a href="index.html">Home</a>
+      <a href="hoodies.html">Hoodies</a>
+      <a href="tshirts.html">T-Shirts</a>
+      <a href="cart.html">Shipping Bag <span class="badge" id="cartCount">0</span></a>
+      <a href="login.html">Login</a>
     </nav>
+
   </div>
 </header>
+
 
 <main class="container">
   <section class="section">

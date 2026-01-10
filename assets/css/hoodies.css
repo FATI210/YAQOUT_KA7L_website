@@ -1,0 +1,34 @@
+/* ==========================================
+   HOODIES PAGE LAYOUT FIX
+   ========================================== */
+
+/* Push all content below the fixed navbar */
+main {
+  padding-top: 88px;
+}
+
+/* Remove home-page hero behavior */
+.hero {
+  min-height: auto;
+  height: auto;
+  padding-top: 0;
+  padding-bottom: 0;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* Prevent any transform shifting */
+.hero-grid {
+  margin-top: 0;
+  transform: none;
+}
+
+/* Tighten spacing above the shop header */
+.section:first-of-type {
+  margin-top: 0;
+}
+
+/* Make the shop panel sit right under navbar */
+.panel {
+  margin-top: 0;
+}

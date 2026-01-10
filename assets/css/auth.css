@@ -1,0 +1,25 @@
+.auth{
+  padding-top:120px;
+  max-width:500px;
+  margin:auto;
+}
+/* Push forms below fixed navbar */
+main {
+  padding-top: 100px;
+}
+
+/* Center the auth card */
+.auth {
+  max-width: 480px;
+  margin: 40px auto;
+}
+
+/* Input spacing */
+.form {
+  margin-top: 20px;
+}
+
+/* Button spacing */
+.form .btn {
+  margin-top: 10px;
+}
