@@ -1,34 +1,23 @@
-/* ==========================================
-   HOODIES PAGE LAYOUT FIX
-   ========================================== */
+/* === Hoodies page layout === */
 
-/* Push all content below the fixed navbar */
+/* Same navbar offset as T-Shirts */
 main {
-  padding-top: 88px;
+  padding-top: 90px;
 }
 
-/* Remove home-page hero behavior */
+/* First section spacing */
+.section:first-child {
+  margin-top: 40px;
+}
+
+/* Make sure hero does not steal height */
 .hero {
   min-height: auto;
-  height: auto;
   padding-top: 0;
   padding-bottom: 0;
-  align-items: flex-start;
-  justify-content: flex-start;
 }
 
-/* Prevent any transform shifting */
-.hero-grid {
-  margin-top: 0;
-  transform: none;
-}
-
-/* Tighten spacing above the shop header */
-.section:first-of-type {
-  margin-top: 0;
-}
-
-/* Make the shop panel sit right under navbar */
-.panel {
-  margin-top: 0;
+/* Product grid spacing */
+.cards {
+  margin-top: 40px;
 }
