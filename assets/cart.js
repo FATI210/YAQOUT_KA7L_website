@@ -3,7 +3,8 @@ function setCart(cart){ localStorage.setItem('yk_cart', JSON.stringify(cart)); }
 
 function addToCart(item){
   const cart = getCart();
-  const key = `${item.id}__${item.size}`;
+ const key = `${item.id}__${item.size}__${item.color}`;
+
   const existing = cart.find(x => x.key === key);
   if(existing) existing.qty += item.qty;
   else cart.push({ ...item, key });

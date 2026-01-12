@@ -15,3 +15,6 @@
     countEl.textContent = String(count);
   }
 })();
+function ykMoney(value, currency = "TL") {
+  return `${value}${currency}`;
+}

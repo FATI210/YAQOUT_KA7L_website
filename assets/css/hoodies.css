@@ -21,3 +21,54 @@ main {
 .cards {
   margin-top: 40px;
 }
+.slider {
+  position: relative;
+}
+
+.slider img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.slider button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,.6);
+  color: white;
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.slider .prev { left: 10px; }
+.slider .next { right: 10px; }
+.meta{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-top:6px;
+}
+
+.meta .price{
+  font-weight:700;
+  font-size:15px;
+}
+
+.meta .tag{
+  font-size:11px;
+  padding:4px 10px;
+  border-radius:999px;
+  background:rgba(255,255,255,.08);
+  color:rgba(255,255,255,.85);
+}
+
+.sub{
+  margin-top:6px;
+  font-size:12.5px;
+  line-height:1.4;
+  color:rgba(255,255,255,.65);
+}
