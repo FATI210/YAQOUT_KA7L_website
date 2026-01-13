@@ -111,3 +111,32 @@ main {
 
 .slider .prev { left: 12px; }
 .slider .next { right: 12px; }
+.card {
+  transition: all .35s cubic-bezier(.2,.8,.2,1);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(0,0,0,.6);
+}
+
+.card .btn {
+  transition: .3s ease;
+}
+
+.card:hover .btn {
+  background: white;
+  color: black;
+}
+.sub {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: rgba(255,255,255,0.75);
+  min-height: 40px;
+}
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
