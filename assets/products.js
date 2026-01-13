@@ -63,5 +63,73 @@ const YK_PRODUCTS = {
 
 ],
 
-  tshirts: []
+  tshirts: [
+   {
+  id: "pharaohs-legacy",
+  name: "Pharaohs Legacy T-Shirt",
+  price: 950,
+  currency: "TL",
+  tag: "Black & White Edition",
+  colors: ["black", "white"],
+  sizes: ["S", "M", "L", "XL", "XXL", "3XL"],
+  description: "A bold tribute to ancient Egypt.",
+  images: {
+    black: [
+      "assets/img/pharaohs-legacy-black-front.png",
+      "assets/img/pharaohs-legacy-back-black.png"
+    ],
+    white: [
+      "assets/img/pharaohs-legacy-front-white.png",
+      "assets/img/pharaohs-legacy-back-white.png"
+    ]
+  }
+},
+{
+  id: "syria-memory",
+  name: "Syria Memory T-Shirt",
+  price: 950,
+  currency: "TL",
+  tag: "Black & White Edition",
+  colors: ["black", "white"],
+  sizes: ["S", "M", "L", "XL", "XXL", "3XL"],
+  short: "Fragments of Syria — memory, resistance, and history stitched into streetwear.",
+  description: "A memory of Syria,carried on fabric.",
+
+  images: {
+    black: [
+      "assets/img/Syria Memory T-Shirt front black.png",
+      "assets/img/Syria Memory T-Shirt back black.png"
+    ],
+    white: [
+      "assets/img/Syria Memory T-Shirt front white.png",
+      "assets/img/Syria Memory T-Shirt back white.png"
+    ]
+  }
+},
+
+{
+  id: "palestine-memory",
+  name: "Palestine Memory T-Shirt",
+  price: 950,
+  currency: "TL",
+  tag: "Black & White Edition",
+  colors: ["black", "white"],
+  sizes: ["S", "M", "L", "XL", "XXL", "3XL"],
+
+  short: "A collage of memory, resistance, and Palestinian identity.",
+
+  description: "This piece is not decoration. It is remembrance, identity, and voice.",
+  images: {
+    black: [
+      "assets/img/Palestine Memory T-Shirt front black.png",
+      "assets/img/Palestine Memory T-Shirt back black.png"
+    ],
+    white: [
+      "assets/img/Palestine Memory T-Shirt front white.png",
+      "assets/img/Palestine Memory T-Shirt back white.png"
+    ]
+  }
+}
+
+]
 };

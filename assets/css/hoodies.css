@@ -72,3 +72,42 @@ main {
   line-height:1.4;
   color:rgba(255,255,255,.65);
 }
+.slider {
+  position: relative;
+  overflow: hidden;
+}
+
+.slider img {
+  width: 100%;
+  display: block;
+  transition: transform 0.35s ease, opacity 0.25s ease;
+}
+
+.slider.fade-out img {
+  opacity: 0;
+  transform: translateX(-20px);
+}
+
+.slider.fade-in img {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slider .prev,
+.slider .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0,0,0,.55);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.slider .prev { left: 12px; }
+.slider .next { right: 12px; }
