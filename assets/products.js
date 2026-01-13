@@ -50,7 +50,7 @@ const YK_PRODUCTS = {
       },
       colors: ["white"],
       sizes: ["S","M","L","XL","XXL","3XL"],
-
+      description:"Walk like a Samurai."
     },
     {
       id: "Yaman",
@@ -65,7 +65,7 @@ const YK_PRODUCTS = {
       },
       colors: ["black"],
       sizes: ["S","M","L","XL","XXL","3XL"],
-
+description:"Embrace the spirit of Yemen with this bold hoodie design."
     },
 
     {
