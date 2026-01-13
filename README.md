@@ -1,23 +1,22 @@
-# YAQOUT&KA7L — Mini Store (HTML/CSS/JS)
+# YAQOUT&KA7L — Black & White Streetwear Store
 
-## Pages
-- index.html — Home + featured items
-- hoodies.html — Hoodies collection (1200TL)
-- tshirts.html — T‑Shirts (600TL)
-- cart.html — Shipping Bag (cart)
-- login.html — Login (front-end demo)
-- register.html — Create account (front-end demo)
+A minimalist black-and-white e-commerce website for YAQOUT&KA7L streetwear, featuring hoodies and T-shirts with cultural, political, and identity-driven designs.
 
-## Run on your Mac (VS Code)
-1) Open this folder in VS Code  
-2) Install the **Live Server** extension  
-3) Right-click `index.html` → **Open with Live Server**
+## Overview
+Users can browse products, switch colors, select sizes, add to cart, and use a demo login system. All data is stored using LocalStorage.
 
-## Edit products
-Open `assets/products.js` and change:
-- name, price, image
-- add more products (copy an object and give it a new id)
+## Technologies
+HTML5, CSS3, JavaScript, LocalStorage, Git.
 
-## Notes
-- Cart + accounts use `localStorage` (browser).  
-- This is a demo website: no real payment/shipping yet.
+## How to Run
+Open index.html using Live Server or directly in a browser.
+
+## Authentication
+Users register and login using LocalStorage keys: yk_users and yk_session.
+
+## Cart
+Shopping cart stored under yk_cart.
+
+## Author
+Ali Hesham ID:230408905
+M.Fateh ID:230408906
