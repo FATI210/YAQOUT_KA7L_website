@@ -17,19 +17,20 @@
     const cart = JSON.parse(localStorage.getItem("yk_cart") || "[]");
     countEl.textContent = cart.reduce((s, i) => s + (i.qty || 1), 0);
   }
+  const accountLink = document.getElementById("accountLink");
+const user = localStorage.getItem("yk_user");
 
-  // 🔥 ACCOUNT NAME IN HEADER
-  const session = JSON.parse(localStorage.getItem("yk_session") || "null");
-  const users = JSON.parse(localStorage.getItem("yk_users") || "[]");
+if (accountLink && user) {
+  accountLink.textContent = user.charAt(0).toUpperCase();
+  accountLink.href = "#";
 
-  const accountLink = document.querySelector('.menu a[href="login.html"]');
-
-  if (session && accountLink) {
-    const user = users.find(u => u.email === session.email);
-    if (user) {
-      accountLink.textContent = user.name;
-      accountLink.href = "login.html";
+  accountLink.addEventListener("click", () => {
+    if (confirm("Logout?")) {
+      localStorage.removeItem("yk_user");
+      window.location.reload();
     }
-  }
+  });
+}
+
 
 })();

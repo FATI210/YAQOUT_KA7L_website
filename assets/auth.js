@@ -27,67 +27,41 @@ document.addEventListener("DOMContentLoaded", () => {
   const msg = document.getElementById("msg");
   const session = getSession();
 
-  /* REGISTER */
-  if(page === "register"){
-    const form = document.getElementById("registerForm");
+  /* =========================
+   LOGIN
+========================= */
+const loginForm = document.getElementById("loginForm");
 
-    form.onsubmit = e => {
-      e.preventDefault();
+if (loginForm) {
+  loginForm.addEventListener("submit", function (e) {
+    e.preventDefault();
 
-      const name = form.name.value.trim();
-      const email = form.email.value.trim().toLowerCase();
-      const pass = form.password.value;
+    const email = this.email.value.trim();
+    if (!email) return;
 
-      if(!name || !email || pass.length < 6){
-        msg.innerHTML = "Invalid data";
-        return;
-      }
+    // save user session
+    localStorage.setItem("yk_user", email);
 
-      const users = getUsers();
-      if(users.find(u=>u.email === email)){
-        msg.innerHTML = "Email already exists";
-        return;
-      }
+    // redirect
+    window.location.href = "index.html";
+  });
+}
 
-      const user = { name, email, pass };
-      users.push(user);
-      setUsers(users);
-      setSession(user);
+/* =========================
+   REGISTER
+========================= */
+const registerForm = document.getElementById("registerForm");
 
-      location.href = "index.html";
-    };
-  }
+if (registerForm) {
+  registerForm.addEventListener("submit", function (e) {
+    e.preventDefault();
 
-  /* LOGIN */
-  if(page === "login"){
-    const form = document.getElementById("loginForm");
+    const email = this.email.value.trim();
+    if (!email) return;
 
-    if(session){
-      form.style.display = "none";
-      msg.innerHTML = `
-        <div class="login-status">
-          Logged in as <b>${session.name}</b><br><br>
-          <button class="btn ghost" id="logoutBtn">Logout</button>
-        </div>
-      `;
-      document.getElementById("logoutBtn").onclick = logout;
-      return;
-    }
+    localStorage.setItem("yk_user", email);
+    window.location.href = "index.html";
+  });
+}
 
-    form.onsubmit = e => {
-      e.preventDefault();
-
-      const email = form.email.value.trim().toLowerCase();
-      const pass = form.password.value;
-
-      const user = getUsers().find(u => u.email === email && u.pass === pass);
-      if(!user){
-        msg.innerHTML = "Wrong email or password";
-        return;
-      }
-
-      setSession(user);
-      location.href = "index.html";
-    };
-  }
 });
