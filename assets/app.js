@@ -1,42 +1,35 @@
-(function(){
+(function () {
 
-  /* -------------------------
-     Mobile menu
-  ------------------------- */
-  const menu = document.getElementById('menu');
-  const btn = document.getElementById('hamburger');
-  if(btn && menu){
-    btn.addEventListener('click', ()=> menu.classList.toggle('open'));
+  // Hamburger
+  const menu = document.getElementById("menu");
+  const btn = document.getElementById("hamburger");
+  if (btn && menu) {
+    btn.addEventListener("click", () => menu.classList.toggle("open"));
   }
 
-  /* -------------------------
-     Footer year
-  ------------------------- */
-  const year = document.getElementById('year');
-  if(year) year.textContent = new Date().getFullYear();
+  // Year
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 
-  /* -------------------------
-     Cart badge
-  ------------------------- */
-  const countEl = document.getElementById('cartCount');
-  if(countEl){
-    const cart = JSON.parse(localStorage.getItem('yk_cart') || '[]');
-    const count = cart.reduce((sum,i)=> sum + (i.qty||1), 0);
-    countEl.textContent = String(count);
+  // Cart count
+  const countEl = document.getElementById("cartCount");
+  if (countEl) {
+    const cart = JSON.parse(localStorage.getItem("yk_cart") || "[]");
+    countEl.textContent = cart.reduce((s, i) => s + (i.qty || 1), 0);
   }
 
-  /* -------------------------
-     Account name in header
-  ------------------------- */
-  const user = JSON.parse(localStorage.getItem("yk_session"));
-  const accountLink = document.getElementById("accountLink");
+  // 🔥 ACCOUNT NAME IN HEADER
+  const session = JSON.parse(localStorage.getItem("yk_session") || "null");
+  const users = JSON.parse(localStorage.getItem("yk_users") || "[]");
 
-  if(user && accountLink){
-    accountLink.textContent = user.name;
-    accountLink.href = "login.html";   // profile page later
+  const accountLink = document.querySelector('.menu a[href="login.html"]');
+
+  if (session && accountLink) {
+    const user = users.find(u => u.email === session.email);
+    if (user) {
+      accountLink.textContent = user.name;
+      accountLink.href = "login.html";
+    }
   }
 
 })();
-function ykMoney(value, currency = "TL") {
-  return `${value}${currency}`;
-}

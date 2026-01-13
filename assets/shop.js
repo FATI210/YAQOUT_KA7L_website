@@ -34,36 +34,45 @@ function renderProducts(kind) {
   const items = YK_PRODUCTS[kind];
 
   grid.innerHTML = items.map(p => `
-    <article class="card">
-      <div class="thumb slider" data-id="${p.id}">
-        <img src="${p.images[p.colors[0]][0]}" alt="${p.name}">
-        ${p.images[p.colors[0]].length > 1 ? `
-          <button class="prev">‹</button>
-          <button class="next">›</button>
-        ` : ""}
-      </div>
+<article class="card">
 
-      <div class="body">
-        <h3>${p.name}</h3>
-        <div class="price">${p.price} ${p.currency}</div>
-        <div class="sub">${p.short || ""}</div>
+  <div class="thumb slider" data-id="${p.id}">
+    <img src="${p.images[p.colors[0]][0]}" alt="${p.name}">
+    <button class="prev">‹</button>
+    <button class="next">›</button>
+  </div>
 
-        <div class="colors">
-          ${p.colors.map((c,i)=>`
-            <button class="color-btn ${i===0?'active':''}" data-color="${c}">${c}</button>
-          `).join("")}
-        </div>
+  <div class="body">
+    <h3 class="product-title">${p.name}</h3>
 
-        <input type="hidden" class="selected-color" value="${p.colors[0]}">
+    <div class="product-price">${p.price} ${p.currency}</div>
 
-        <select class="select" data-size="${p.id}">
-          ${p.sizes.map(s=>`<option>${s}</option>`).join("")}
-        </select>
+    <div class="product-desc">
+      ${p.description || p.short || ""}
+    </div>
 
-        <button class="btn primary" data-add="${p.id}">Add to Bag</button>
-      </div>
-    </article>
-  `).join("");
+    <div class="colors">
+      ${p.colors.map((c,i)=>`
+        <button class="color-btn ${i===0?"active":""}" data-id="${p.id}" data-color="${c}">
+          ${c}
+        </button>
+      `).join("")}
+    </div>
+
+    <input type="hidden" class="selected-color" value="${p.colors[0]}">
+
+    <select class="select" data-size="${p.id}">
+      ${p.sizes.map(s => `<option>${s}</option>`).join("")}
+    </select>
+
+    <button class="btn primary" data-add="${p.id}">
+      Add to Bag
+    </button>
+  </div>
+
+</article>
+`).join("");
+
 
   setupCards(items);
 }

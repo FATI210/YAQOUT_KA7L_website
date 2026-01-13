@@ -38,6 +38,37 @@ const YK_PRODUCTS = {
       description: "A bold Arabic calligraphy design forming the map of Palestine — declaring Gaza’s presence, resistance, and voice to the world."
     },
   {
+      id: "Samorai",
+      name: "Samurai Hoodie",
+      price: 1200,
+      currency: "TL",
+      tag: "White Edition",
+      images: {
+        white: [
+          "assets/img/samurai.png"
+        ]
+      },
+      colors: ["white"],
+      sizes: ["S","M","L","XL","XXL","3XL"],
+
+    },
+    {
+      id: "Yaman",
+      name: "Yaman Hoodie",
+      price: 1200,
+      currency: "TL",
+      tag: "black Edition",
+      images: {
+        black: [
+          "assets/img/Yaman.png"
+        ]
+      },
+      colors: ["black"],
+      sizes: ["S","M","L","XL","XXL","3XL"],
+
+    },
+
+    {
   id: "r15-manifest",
   name: "R15 Manifest Hoodie",
   price: 1200,
@@ -67,7 +98,7 @@ const YK_PRODUCTS = {
    {
   id: "pharaohs-legacy",
   name: "Pharaohs Legacy T-Shirt",
-  price: 950,
+  price: 600,
   currency: "TL",
   tag: "Black & White Edition",
   colors: ["black", "white"],
@@ -87,7 +118,7 @@ const YK_PRODUCTS = {
 {
   id: "syria-memory",
   name: "Syria Memory T-Shirt",
-  price: 950,
+  price: 600,
   currency: "TL",
   tag: "Black & White Edition",
   colors: ["black", "white"],
@@ -110,7 +141,7 @@ const YK_PRODUCTS = {
 {
   id: "palestine-memory",
   name: "Palestine Memory T-Shirt",
-  price: 950,
+  price: 600,
   currency: "TL",
   tag: "Black & White Edition",
   colors: ["black", "white"],
